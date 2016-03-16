@@ -1,6 +1,9 @@
 1)	package musicCollection (музыкальная коллекция):
-package data: 
+
+package data:
+
 •	Создание Class Song 
+
 •	Fields: название String title, исполнитель String artist, альбом String album, год int year, массив тегов ArrayList <String> tag array, количество воспроизведений int playbacks, даты воспроизведения ArrayList<Date> playdate, рейтинг double rating
 
 Methods: override ToString() – for output
