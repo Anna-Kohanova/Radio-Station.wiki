@@ -1,5 +1,3 @@
-Welcome to the Radio-Station wiki!
-
 1)	package musicCollection (музыкальная коллекция):
 package data: 
 •	Создание Class Song 
